@@ -1,0 +1,10 @@
+let originalTotal = 850; 
+let minDiscount = 5;
+let maxDiscount = 15;
+let randomDiscount = Math.floor(Math.random() * (maxDiscount - minDiscount + 1)) + minDiscount;
+let amountSaved = (originalTotal * randomDiscount) / 100;
+let finalAdjustedExpense = originalTotal - amountSaved;
+console.log(`Original Total: $${originalTotal}`);
+console.log(`Random Discount: ${randomDiscount}%`);
+console.log(`Amount Saved: -$${amountSaved.toFixed(2)}`);
+console.log(`Final Adjusted Expense: $${finalAdjustedExpense.toFixed(2)}`);
